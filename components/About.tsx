@@ -225,13 +225,13 @@ export default function About() {
 
             <h3 className="text-4xl font-black text-blue-600">
 
-              3+
+              6+
 
             </h3>
 
             <p className="mt-3 text-gray-600">
 
-              Major AI Projects
+              AI & Data Projects
 
             </p>
 
@@ -241,7 +241,7 @@ export default function About() {
 
             <h3 className="text-4xl font-black text-blue-600">
 
-              15+
+              30+
 
             </h3>
 
