@@ -24,6 +24,9 @@ const skillGroups = [
       "Prompt Engineering",
       "PyTorch",
       "Vector Databases",
+      "FAISS",
+      "BM25",
+      "SentenceTransformers",
     ],
   },
 
@@ -43,6 +46,7 @@ const skillGroups = [
       "Model Evaluation",
       "Data Analysis",
       "Probability",
+      "EfficientNet",
     ],
   },
 
@@ -62,6 +66,14 @@ const skillGroups = [
       "SQLite",
       "PostgreSQL",
       "VS Code",
+      "Next.js",
+      "TypeScript",
+      "React",
+      "SQLAlchemy",
+      "Redis",
+      "Celery",
+      "Vercel",
+      "Render",
     ],
   },
 ];
