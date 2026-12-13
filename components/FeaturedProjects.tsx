@@ -27,7 +27,9 @@ const featuredProject = {
     "FastAPI",
     "Python",
     "SQLAlchemy",
-    "Gemini AI",
+    "Gemini API",
+    "PostgreSQL",
+    "JWT Auth",
     "Vercel",
     "Render",
   ],
@@ -39,14 +41,14 @@ const projects = [
     title: "Predictive Modeling",
     description:
       "Machine learning workflows covering data preparation, feature engineering, model comparison, validation and performance optimisation.",
-    technologies: ["Python", "Scikit-Learn", "Pandas", "SQL", "Kaggle"],
+    technologies: ["Python", "Pandas", "NumPy", "Scikit-Learn", "PyTorch", "EfficientNet", "Model Evaluation", "Kaggle"],
   },
   {
     icon: Bot,
     title: "AI Recruitment Agent",
     description:
       "An agent-based recruitment workflow for resume analysis, job requirement extraction, ATS evaluation and tailored application assistance.",
-    technologies: ["Python", "FastAPI", "Ollama", "Agent Tools", "Automation"],
+    technologies: ["Python", "FastAPI", "Ollama", "Hermes", "LLM Tool Calling", "Browser Automation"],
   },
 ];
 
@@ -142,7 +144,7 @@ export default function FeaturedProjects() {
               <div className="label w-fit">Featured · Retrieval & data science</div>
               <h3 className="mt-6 text-3xl font-black">Multi-Modal RAG — Atlas RAG Studio</h3>
               <p className="mt-4 leading-8 text-gray-600">I built a no-login document intelligence app that chunks large files, combines semantic FAISS search with BM25 keyword retrieval, and lets you inspect the evidence and evaluate ranking quality.</p>
-              <div className="mt-6 flex flex-wrap gap-2">{["Python", "FAISS", "BM25", "SentenceTransformers", "RRF", "Streamlit"].map(t => <span key={t} className="tag">{t}</span>)}</div>
+              <div className="mt-6 flex flex-wrap gap-2">{["Python", "PyTorch", "SentenceTransformers", "FAISS", "BM25", "RRF", "Streamlit", "Pandas", "NumPy", "Scikit-learn", "pypdf", "python-docx", "python-pptx", "openpyxl"].map(t => <span key={t} className="tag">{t}</span>)}</div>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="https://atlas-rag-studio.onrender.com" target="_blank" rel="noopener noreferrer" className="btn-primary">Open live app <ArrowUpRight size={18}/></a>
                 <a href="/projects/multi-modal-rag" className="btn-secondary">How I built it <ArrowUpRight size={18}/></a>
