@@ -36,13 +36,6 @@ const featuredProject = {
 const projects = [
   {
     icon: Brain,
-    title: "Multi-Modal RAG",
-    description:
-      "A retrieval-augmented generation system combining semantic and keyword retrieval, FAISS, BM25 and reranking to retrieve more relevant context.",
-    technologies: ["FastAPI", "FAISS", "BM25", "Docker", "PyTorch"],
-  },
-  {
-    icon: Database,
     title: "Predictive Modeling",
     description:
       "Machine learning workflows covering data preparation, feature engineering, model comparison, validation and performance optimisation.",
@@ -143,27 +136,38 @@ export default function FeaturedProjects() {
           </div>
         </motion.article>
 
+        <motion.article initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="card mt-12 overflow-hidden rounded-[32px]">
+          <div className="grid lg:grid-cols-2">
+            <div className="p-8 md:p-10">
+              <div className="label w-fit">Featured · Retrieval & data science</div>
+              <h3 className="mt-6 text-3xl font-black">Multi-Modal RAG — Atlas RAG Studio</h3>
+              <p className="mt-4 leading-8 text-gray-600">I built a no-login document intelligence app that chunks large files, combines semantic FAISS search with BM25 keyword retrieval, and lets you inspect the evidence and evaluate ranking quality.</p>
+              <div className="mt-6 flex flex-wrap gap-2">{["Python", "FAISS", "BM25", "SentenceTransformers", "RRF", "Streamlit"].map(t => <span key={t} className="tag">{t}</span>)}</div>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a href="https://atlas-rag-studio.onrender.com" target="_blank" rel="noopener noreferrer" className="btn-primary">Open live app <ArrowUpRight size={18}/></a>
+                <a href="/projects/multi-modal-rag" className="btn-secondary">How I built it <ArrowUpRight size={18}/></a>
+                <a href="https://github.com/dhanush-1704/Multi-Modal-RAG" target="_blank" rel="noopener noreferrer" className="btn-secondary"><FaGithub size={18}/> Source</a>
+              </div>
+            </div>
+            <div className="flex items-center bg-gradient-to-br from-sky-50 via-white to-blue-50 p-5 md:p-8">
+              <div className="overflow-hidden rounded-2xl border border-blue-100 bg-white shadow-xl">
+                <div className="border-b border-gray-100 px-4 py-3 text-xs font-medium text-gray-400">Atlas RAG Studio · Hybrid retrieval workspace</div>
+                <img src="/atlas-rag-dashboard.svg" alt="Atlas RAG Studio dashboard preview showing BM25 and FAISS hybrid retrieval diagnostics" className="h-auto w-full"/>
+                <div className="border-t border-gray-100 px-4 py-3 text-xs text-gray-500">Illustrative interface preview</div>
+              </div>
+            </div>
+          </div>
+        </motion.article>
+
         <div className="mt-12 grid gap-8 lg:grid-cols-3">
           {projects.map((project, index) => {
             const Icon = project.icon;
             return (
-              <motion.div
-                key={project.title}
-                initial={{ opacity: 0, y: 25 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                whileHover={{ y: -8, scale: 1.02 }}
-                className="card group rounded-[28px] p-8"
-              >
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-50 text-blue-600 transition-all duration-300 group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white">
-                  <Icon size={28} />
-                </div>
+              <motion.div key={project.title} initial={{ opacity: 0, y: 25 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: index * 0.1 }} whileHover={{ y: -8, scale: 1.02 }} className="card group rounded-[28px] p-8">
+                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-50 text-blue-600 transition-all duration-300 group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white"><Icon size={28} /></div>
                 <h3 className="mt-6 text-2xl font-bold">{project.title}</h3>
                 <p className="mt-5 leading-7 text-gray-600">{project.description}</p>
-                <div className="mt-8 flex flex-wrap gap-2">
-                  {project.technologies.map((tech) => <span key={tech} className="tag">{tech}</span>)}
-                </div>
+                <div className="mt-8 flex flex-wrap gap-2">{project.technologies.map((tech) => <span key={tech} className="tag">{tech}</span>)}</div>
               </motion.div>
             );
           })}
