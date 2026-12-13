@@ -12,8 +12,10 @@ import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 const technologies = [
   "Python",
-  "FastAPI",
   "PyTorch",
+  "FastAPI",
+  "FAISS",
+  "BM25",
   "LLMs",
   "AI Agents",
   "SQL",
